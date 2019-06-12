@@ -1,4 +1,6 @@
-Collections of questions, notes, and answers for stuff I've asked about IPFS
+Collections of questions, notes, and answers for stuff I've asked about IPFS.
+
+Questions&Answers and broken down into the smallest subcategory possible. ie instead of a generalized "libp2p" page, a page should focus on specific aspects of libp2p, such as pubsub
 
 * [[PubSub | PubSub]]
 * [[go-libp2p-http | go libp2p http]]
