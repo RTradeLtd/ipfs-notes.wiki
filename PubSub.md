@@ -2,7 +2,7 @@
 
 * [gossipsub specs](https://github.com/libp2p/specs/blob/master/pubsub/gossipsub/README.md)
 
-# Is pubsub supposed to work without any form of service discovery.
+# Q: Is pubsub supposed to work without any form of service discovery.
 
 ### My original question
 
