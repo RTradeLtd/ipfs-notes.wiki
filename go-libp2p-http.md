@@ -1,4 +1,4 @@
-# Can go-libp2p-http take advantage of service discovery
+# Q: Can go-libp2p-http take advantage of service discovery
 
 ## My original question
 
