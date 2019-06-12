@@ -4,3 +4,4 @@ Questions&Answers are broken down into the smallest subcategory possible. ie ins
 
 * [[PubSub | PubSub]]
 * [[go-libp2p-http | go libp2p http]]
+* [[go-ipfs-provider | go ipfs provider]]
