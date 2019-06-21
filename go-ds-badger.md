@@ -1,0 +1,1 @@
+Explanation of `ValueDir` and `Dir` configuration values can be seen [here](https://github.com/dgraph-io/badger/issues/866)
