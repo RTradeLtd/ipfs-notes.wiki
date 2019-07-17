@@ -5,6 +5,8 @@ Questions&Answers are broken down into the smallest subcategory possible. ie ins
 # Topics
 
 * [[PubSub | PubSub]]
+* [[IPNS | IPNS]]
+* [[IPLD | IPLD]]
 
 # Golang Libaries/Packages
 
