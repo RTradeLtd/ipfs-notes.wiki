@@ -1,4 +1,4 @@
-# Status Of `github.com/ipfs/go-merkledag` and using it
+> Status Of `github.com/ipfs/go-merkledag` and what to do about using it
 
 * Largely using old concepts and techniques.
 * If legacy data is not a concern suggested course of action is to move over to `github.com/ipld/go-ipld-prime`.
